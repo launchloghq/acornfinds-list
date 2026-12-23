@@ -1,0 +1,28 @@
+name: Update the list
+on:
+  schedule:
+    - cron: '20 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Take the list from acornfinds.com
+        run: |
+          curl -fsS --retry 3 --max-time 30 https://acornfinds.com/finds.md -o new.md
+          # An answer that is not the list never replaces it.
+          head -1 new.md | grep -qx '# Small apps worth finding'
+          grep -q '^- \*\*\[' new.md
+          mv new.md README.md
+      - name: Save it when something changed
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update the list' README.md
+          git push
