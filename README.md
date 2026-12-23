@@ -28,4 +28,3 @@ Small apps and tools made by small teams. Each line says what the app does, what
 
 Made something small and useful? [Send the link](https://acornfinds.com/submit). It is free. Nobody can buy a place or a better word, and a line that was paid to be reviewed faster says so.
 
-Something wrong here, or want your app taken out? Write to hello@acornfinds.com.
