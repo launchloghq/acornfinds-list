@@ -20,6 +20,14 @@ Small apps and tools made by small teams. Each line says what the app does, what
 
 - **[Ôn thi bằng lái](http://onthibanglai.io.vn/)**: Practise Vietnam's 600 driving theory questions offline. Price: Studying and mock tests free; Pro price not shown. Level: All 15 licence classes, A1 to DE. Runs on: iPhone, iPad, Android. Pro: Removes the ads. Missing: The site is only in Vietnamese and shows no price for Pro. [Our page](https://acornfinds.com/p/on-thi-bang-lai)
 
+## Health and habits
+
+- **[Courtopia](https://courtopia.app/)**: Turns badminton session videos into rally highlights. Price: Free; Pro price not shown, yearly plan has a 7-day trial. What it tracks: Rallies, longest rally, shots, match scores. Where your data is: Videos analysed and kept on your phone. Who made it: InspireUI Company Limited. Missing: The site does not show what Courtopia Pro costs. The person who runs AcornFinds works at the company that makes this. [Our page](https://acornfinds.com/p/courtopia)
+
+## Home and family
+
+- **[Siroo](https://siroo.inspireui.com/)**: Meal reminders and a health record for dogs and cats. Price: Free; Siroo Plus is an optional subscription, price not shown. Runs on: iPhone, iPad and Android. Pets: Dogs and cats, several per account. Missing: The price of Siroo Plus isn't shown. The person who runs AcornFinds works at the company that makes this. [Our page](https://acornfinds.com/p/siroo)
+
 ## Just for fun
 
 - **[Merjo](https://merjo.chungxon.dev/)**: Chain equal numbers into bigger tiles. Price: Free with ads; Remove Ads is a one-time purchase. Sign-up: None. Plays in: Android, iPhone and iPad (iOS 15 or later). Time for one go: 30 moves on the Daily board. Missing: The site does not say what removing the ads costs. The person who runs AcornFinds works at the company that makes this. [Our page](https://acornfinds.com/p/merjo)
