@@ -30,6 +30,7 @@ Small apps and tools made by small teams. Each line says what the app does, what
 
 ## Just for fun
 
+- **[FluxNative Game Studio](https://games.fluxnative.app/)**: Small strategy, puzzle and arcade games for phones. Price: Free to play, with optional purchases in the games. On iPhone and Android: Era Rumble, Merjo. On Android only: Neon Pulse. Coming soon: Grav Core, Solstice Ward. Missing: The site names what you can buy in each game, but not what it costs. Merjo also shows small banner ads. The person who runs AcornFinds works at the company that makes this. [Our page](https://acornfinds.com/p/fluxnative-game-studio)
 - **[Merjo](https://merjo.chungxon.dev/)**: Chain equal numbers into bigger tiles. Price: Free with ads; Remove Ads is a one-time purchase. Sign-up: None. Plays in: Android, iPhone and iPad (iOS 15 or later). Time for one go: 30 moves on the Daily board. Missing: The site does not say what removing the ads costs. The person who runs AcornFinds works at the company that makes this. [Our page](https://acornfinds.com/p/merjo)
 
 ## Add yours
