@@ -4,6 +4,7 @@ Small apps and tools made by small teams. Each line says what the app does, what
 
 ## Getting things done
 
+- **[AIGPTZero](https://aigptzero.com/)**: Estimates how likely it is that AI wrote a text. Price: Two free scans a day; Pro normally $239.88 a year. Runs on: the web. Free plan limit: 2 scans a day. Export: PDF reports on paid plans. Missing: Downloadable PDF reports of a scan need a paid plan. [Our page](https://acornfinds.com/p/aigptzero)
 - **[Aback Jobs](https://abackjobs.com/)**: One search for jobs, with free interview practice. Price: Free during launch. The Pro plan was $19 a month. Runs on: The web. Account needed: Only to save jobs, track applications or get alerts. Missing: The site doesn't say when the free launch offer ends. [Our page](https://acornfinds.com/p/aback-jobs)
 - **[Balabolka](https://cross-plus-a.com/balabolka.htm)**: Reads documents aloud and saves them as audio. Price: Free; supported by sales of the author's Cross+A. Runs on: Windows 7, 8, 10, 11. Export: Audio files, with synced text. Missing: It needs at least one computer voice installed to work. [Our page](https://acornfinds.com/p/balabolka)
 - **[Marked 3](https://markedapp.com/)**: See the finished page while you write Markdown on a Mac. Price: Free trial, then $2.99 a month. $39 to own it until January 1, down from $69.99. Runs on: macOS 11 or newer. Exports to: PDF, Word, EPUB, HTML. Missing: It only previews, so you still need another app to write in. [Our page](https://acornfinds.com/p/marked-3)
@@ -15,6 +16,7 @@ Small apps and tools made by small teams. Each line says what the app does, what
 
 ## Design and media
 
+- **[TTSStudio.ai](https://ttsstudio.ai/)**: Turns pasted text into downloadable spoken audio. Price: Free to try; paid plans from $9.99 a month. Saves as: MP3, WAV, optional SRT captions. Runs on: the web. Missing: The free tier covers only selected features. [Our page](https://acornfinds.com/p/ttsstudio-ai)
 - **[Flority](https://www.florityapp.com/)**: Arrange a bouquet in your browser and send it as a picture. Price: Free in the browser. The iPhone app has paid plans. Runs on: the web, in a browser. Saves as: A flower-card image. Account needed: No. Missing: Saved arrangements stay on one device, with no cloud backup. [Our page](https://acornfinds.com/p/flority)
 - **[Muse Art AI](https://www.museartai.com/)**: Makes and fixes pictures and short videos with AI. Price: Credit packs from $5 for 500 credits. Makes: Images, videos and storyboards. Account needed: Sign in for free credits. Watermark: None on paid packs. Missing: Credits run out 30 days after you buy them. [Our page](https://acornfinds.com/p/muse-art-ai)
 
@@ -25,6 +27,7 @@ Small apps and tools made by small teams. Each line says what the app does, what
 
 ## Running a business
 
+- **[Klarr](https://www.klarr.net/)**: Restaurant bookings and reviews you can run through Claude. Price: Bookings 29 €, visibility 37.50 €, both 59 € monthly, excluding VAT. Priced by: Per restaurant, monthly, no commitment. Works with: Claude, ChatGPT, Grok, Mistral, Stripe. Runs on: iPhone, iPad, Android. Missing: Deposits and online payments need your own Stripe account. [Our page](https://acornfinds.com/p/klarr)
 - **[FluxBuilder](https://fluxbuilder.com/)**: Turns an online shop into iPhone and Android apps. Price: Free to design and preview; Basic $39 a month, Professional $49 a month, Ultra $900 a year. Free plan limit: Design, preview and demo builds. Works with: WooCommerce, Shopify, WordPress, Magento and others. Runs on: Windows, macOS and the web. Missing: Having their team publish the app for you costs extra. The person who runs AcornFinds works at the company that makes this. [Our page](https://acornfinds.com/p/fluxbuilder)
 
 ## Learning
