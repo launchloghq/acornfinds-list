@@ -4,6 +4,7 @@ Small apps and tools made by small teams. Each line says what the app does, what
 
 ## Getting things done
 
+- **[Aback Tools](https://abacktools.com/)**: Thousands of free file, text and number tools. Price: Free. Runs on: the web, in your browser. Free plan limit: Free, no account needed. Number of tools: 3,118. Missing: Pages carry sponsor ads in a side column. [Our page](https://acornfinds.com/p/aback-tools)
 - **[AIGPTZero](https://aigptzero.com/)**: Estimates how likely it is that AI wrote a text. Price: Two free scans a day; Pro normally $239.88 a year. Runs on: the web. Free plan limit: 2 scans a day. Export: PDF reports on paid plans. Missing: Downloadable PDF reports of a scan need a paid plan. [Our page](https://acornfinds.com/p/aigptzero)
 - **[Aback Jobs](https://abackjobs.com/)**: One search for jobs, with free interview practice. Price: Free during launch. The Pro plan was $19 a month. Runs on: The web. Account needed: Only to save jobs, track applications or get alerts. Missing: The site doesn't say when the free launch offer ends. [Our page](https://acornfinds.com/p/aback-jobs)
 - **[Balabolka](https://cross-plus-a.com/balabolka.htm)**: Reads documents aloud and saves them as audio. Price: Free; supported by sales of the author's Cross+A. Runs on: Windows 7, 8, 10, 11. Export: Audio files, with synced text. Missing: It needs at least one computer voice installed to work. [Our page](https://acornfinds.com/p/balabolka)
@@ -37,6 +38,7 @@ Small apps and tools made by small teams. Each line says what the app does, what
 
 ## Health and habits
 
+- **[BabyLog](https://babylog.com.au/)**: Shared baby log for feeds, sleep and nappies. Price: Free forever; Pro A$8 a month after a 14-day trial. What it tracks: Feeds, sleep, nappies, growth, medication and more. Where your data is: Saved on the phone first, then synced. Runs on: iPhone, Android, iPad, desktop browser. Missing: The Pro trial turns into A$8 a month after 14 days. [Our page](https://acornfinds.com/p/babylog)
 - **[Courtopia](https://courtopia.app/)**: Turns badminton session videos into rally highlights. Price: Free; Pro price not shown, yearly plan has a 7-day trial. What it tracks: Rallies, longest rally, shots, match scores. Where your data is: Videos analysed and kept on your phone. Who made it: InspireUI Company Limited. Missing: The site does not show what Courtopia Pro costs. The person who runs AcornFinds works at the company that makes this. [Our page](https://acornfinds.com/p/courtopia)
 
 ## Home and family
@@ -48,6 +50,8 @@ Small apps and tools made by small teams. Each line says what the app does, what
 
 ## Just for fun
 
+- **[Émoi](https://www.getemoi.app/)**: A love story in French texts with AI characters. Price: Free with 30 messages a day; Émoi+ subscription raises it to 200. Runs on: iPhone, iPad; first chapters in a browser. Sign-up: No account needed; 18 and over. Players: One, with eight AI characters. Missing: There's no Android version, only iPhone and iPad. [Our page](https://acornfinds.com/p/emoi)
+- **[flew.world](https://flew.world/)**: Turns your year's flights into a short globe video. Price: Free; there are no paid plans at the moment. Sign-up: Not needed to preview your map. Plays in: Your phone or computer browser. Video length: About 20 seconds, vertical. Missing: Saving the video needs an up-to-date Chrome, Edge, Firefox or Safari. [Our page](https://acornfinds.com/p/flew-world)
 - **[Cross+A](https://cross-plus-a.com/)**: Finds crossword words and solves logic puzzles. Price: Limited version free. Full version €24 once, in the Christmas sale. Runs on: Windows. Dictionary: 159,000 English words. Other languages: Word lists available to download. Missing: The free version only shows six-letter words and some puzzle types. [Our page](https://acornfinds.com/p/cross-a)
 - **[Era Rumble](https://games.fluxnative.app/games/era-rumble/)**: Send tiny cavemen down a road to smash a castle. Price: Free to play, with optional ads and in-app purchases. Runs on: iOS, Android. Players: One, against the computer. Adventure: 24 stages across two ages. Missing: The site does not say whether it plays offline. The person who runs AcornFinds works at the company that makes this. [Our page](https://acornfinds.com/p/era-rumble)
 - **[Stirry](https://stirry.chungxon.dev/)**: Mix paint drops until they match a target color. Price: Free with banner ads; the price to remove them isn't shown. Sign-up: None, there is no account. Runs on: Android, iPhone and iPad. Players: One; the daily color is shared. Missing: The page also calls the iPhone version "coming soon". [Our page](https://acornfinds.com/p/stirry)
